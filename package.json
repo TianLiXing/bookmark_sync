@@ -1,0 +1,30 @@
+{
+  "name": "bookmark-sync",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "跨设备、跨浏览器书签同步扩展（WebDAV + 端到端加密）",
+  "scripts": {
+    "dev": "wxt",
+    "build": "wxt build && node scripts/gen-filelist.mjs",
+    "zip": "npm run build && node scripts/zip-dist.mjs",
+    "dist": "npm run zip",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "jszip": "^3.10.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "webextension-polyfill": "^0.12.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@wxt-dev/module-react": "^1.2.2",
+    "typescript": "^5.7.0",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}

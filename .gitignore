@@ -1,0 +1,41 @@
+# 依赖
+node_modules/
+
+# 构建产物与缓存
+.wxt/
+.output/
+dist/
+output/
+
+# 工具 / IDE / 系统
+.codeartsdoer/
+.security/
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db
+
+# 密钥 / 凭据 / 私钥（严禁提交）
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.pfx
+*.p12
+
+# 应用产生的敏感数据 / 配置备份（严禁提交）
+config/
+*.bmcfg
+*.enc
+baseline*.json
+recovered*.html
+恢复*.html
+
+# 本地环境
+*.local
+# 测试 / 覆盖率 / TS 缓存
+coverage/
+.vitest/
+*.tsbuildinfo
